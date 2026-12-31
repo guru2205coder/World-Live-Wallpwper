@@ -1,0 +1,55 @@
+{
+  "qualityPreset": {
+    "type": "dropdown",
+    "text": "Rendering Quality",
+    "value": 2,
+    "options": [
+      "Power Saver (2K · 30 FPS)",
+      "Balanced (4K · 30 FPS)",
+      "High (4K · 60 FPS)"
+    ],
+    "help": "Choose Power Saver for laptops and integrated graphics, or High for 4K desktop displays."
+  },
+  "showClock": {
+    "type": "checkbox",
+    "text": "Show IST Clock",
+    "value": true,
+    "help": "Display the minimal Indian Standard Time clock in the top-right corner."
+  },
+  "showClouds": {
+    "type": "checkbox",
+    "text": "Show Cloud Layer",
+    "value": true,
+    "help": "Render slowly drifting realistic cloud cover above the Earth."
+  },
+  "showStars": {
+    "type": "checkbox",
+    "text": "Show Star Field",
+    "value": true,
+    "help": "Render subtle deep-space background stars."
+  },
+  "cityLightsIntensity": {
+    "type": "slider",
+    "text": "Night City Lights",
+    "value": 100,
+    "min": 40,
+    "max": 180,
+    "help": "Adjust the brightness of nighttime city lights on the dark hemisphere."
+  },
+  "atmosphereIntensity": {
+    "type": "slider",
+    "text": "Atmosphere Glow",
+    "value": 100,
+    "min": 40,
+    "max": 160,
+    "help": "Adjust the subtle blue atmospheric scattering around the Earth."
+  },
+  "cloudDriftSpeed": {
+    "type": "slider",
+    "text": "Cloud Drift Speed",
+    "value": 100,
+    "min": 0,
+    "max": 300,
+    "help": "Control how fast the cloud layer drifts independently over the stationary Earth."
+  }
+}

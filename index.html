@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="India-centred real-time 3D Earth live desktop wallpaper with astronomically accurate day/night lighting, nighttime city lights, clouds, atmosphere, and IST clock." />
+  <title>India — Real-Time 3D Earth Wallpaper</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <canvas id="earth-canvas" aria-label="Real-time 3D Earth centred on India"></canvas>
+
+  <aside id="clock-overlay" class="clock-overlay" aria-live="polite" aria-label="Indian Standard Time">
+    <div id="clock-time" class="clock-time">
+      <span id="clock-hm">--:--</span><span id="clock-sec" class="clock-sec">:--</span>
+    </div>
+    <div id="clock-meta" class="clock-meta">
+      <span id="clock-date">Loading IST…</span>
+    </div>
+    <div id="clock-tz" class="clock-tz">IST · UTC+5:30</div>
+  </aside>
+
+  <div id="status-notice" class="status-notice" hidden role="status"></div>
+
+  <noscript>
+    <div class="noscript-message">
+      This live 3D Earth wallpaper requires JavaScript and WebGL enabled.
+    </div>
+  </noscript>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
